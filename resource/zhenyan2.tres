@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ZhenYan" load_steps=2 format=3 uid="uid://c02ya6eb35h1v"]
+
+[ext_resource type="Script" uid="uid://b2yya6ea35h0u" path="res://resource/zhenyan.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+zhenren_list = Array[String](["艾琳", "艾琳", "艾琳", "艾琳", "艾琳"])
+zhenyan_list = Array[String](["[color=lightblue]大家仔细看这几个血字。m，i，……最后一个符号，其实是n！[/color]", "[color=lightblue]很显然，被害人没能把信息写完。那么，这到底是什么意思？min，米娜，mina。[/color]", "[color=lightblue]看来，答案已经显而易见了吧。[/color]", "[color=lightblue]更何况，着火的时候，我记得你是第一个发现的吧，相当可疑啊。[/color]", "[color=lightblue]凶手就是你，米娜。[/color]"])
+zhuiwen_list = Dictionary[int, Dictionary]({
+0: {
+"（反驳）这可能不是n": "zhuiwen2_0"
+},
+1: {
+"（反驳）可能是真凶嫁祸的": "zhuiwen2_1_correct"
+},
+2: {},
+3: {
+"（追问）米娜小姐，你当时为什么在图书馆附近": "zhuiwen2_3"
+},
+4: {
+"……": "zhuiwen2_4"
+}
+})
+special_index = -1
+metadata/_custom_type_script = "uid://b2yya6ea35h0u"

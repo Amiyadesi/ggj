@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ZhenYan" load_steps=3 format=3 uid="uid://behj4c2xgh5jw"]
+
+[ext_resource type="Script" uid="uid://b2yya6ea35h0u" path="res://resource/zhenyan.gd" id="1_script"]
+
+[sub_resource type="Resource" id="Resource_qjsgh"]
+metadata/__load_path__ = "res://resource/zhenwu/zhenwu4.tres"
+
+[resource]
+script = ExtResource("1_script")
+zhenren_list = Array[String](["雾岛莉亚"])
+zhenyan_list = Array[String](["[color=cyan]（还有一个物品，我一直不理解它的意义。）[/color]"])
+zhuiwen_list = Dictionary[int, Dictionary]({
+0: {
+"凶手是故意留下这个的": "special_question_intentional",
+"凶手没看见": "special_question_notseen"
+}
+})
+needed_zhenwu = SubResource("Resource_qjsgh")
+metadata/_custom_type_script = "uid://b2yya6ea35h0u"

@@ -1,0 +1,76 @@
+[gd_scene load_steps=8 format=3 uid="uid://bc5dyev8yknd7"]
+
+[ext_resource type="Script" uid="uid://ck8iartde0tyt" path="res://scene/ui/volume_slider.gd" id="1_870sk"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_b5f6u"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_tqoya"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_k65ib"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wscrc"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.50534403, 0.5053441, 0.5053438, 0.6)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 6
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mswub"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.78066295, 0.78066295, 0.0067243436, 0.4)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 6
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hybxs"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(5.721356, 5.721356, 0, 0.7490196)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 6
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[node name="HSlider" type="HSlider"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_icons/grabber = SubResource("ImageTexture_b5f6u")
+theme_override_icons/grabber_highlight = SubResource("ImageTexture_tqoya")
+theme_override_icons/grabber_disabled = SubResource("ImageTexture_k65ib")
+theme_override_styles/slider = SubResource("StyleBoxFlat_wscrc")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_mswub")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_hybxs")
+max_value = 1.0
+step = 0.001
+value = 0.5
+script = ExtResource("1_870sk")
+
+[node name="ValueChangeStream" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+
+[node name="DragStream" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true

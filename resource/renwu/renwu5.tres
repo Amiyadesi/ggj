@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://wkhkoc6tq1s8"]
+
+[ext_resource type="Texture2D" uid="uid://c1cm1ns2e3v4i" path="res://assets/character/2hermit.png" id="1_obt8o"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="2_qelut"]
+
+[resource]
+script = ExtResource("2_qelut")
+name = "浅见 瞳"
+description = "能让一个人在认知上看不到她 类似于隐身的效果 但是只对一个人有效 实际上是能看到的 但是魔法对象潜意识里会忘记这件事"
+icon = ExtResource("1_obt8o")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

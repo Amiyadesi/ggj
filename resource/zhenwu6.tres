@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=4 format=3 uid="uid://ldscchoyd450"]
+
+[ext_resource type="Texture2D" uid="uid://mk6ltvoihs58" path="res://assets/bg/in_firelib.png" id="1_0f2na"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_script"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kose"]
+atlas = ExtResource("1_0f2na")
+region = Rect2(576, 1112, 356, 243)
+
+[resource]
+script = ExtResource("1_script")
+name = "掉落一地的书本"
+description = "图书馆的书本散落一地。"
+icon = SubResource("AtlasTexture_0kose")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://dv8d8p74c5unb"]
+
+[ext_resource type="Texture2D" uid="uid://7qrtddx5ls34" path="res://assets/character/5priestess.png" id="1_0o50d"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_hd2pw"]
+
+[resource]
+script = ExtResource("1_hd2pw")
+name = "索菲"
+description = "女教皇
+读心术 但是只能感知到对方此时的情绪"
+icon = ExtResource("1_0o50d")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LiHui" load_steps=6 format=3 uid="uid://dcuqp5tndve6"]
+
+[ext_resource type="Script" uid="uid://bkw3jfnlhhb6f" path="res://resource/lihui.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://4rcirpdmby86" path="res://assets/character/2ax.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cctl5ic6weg3e" path="res://assets/character/2ex.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cnmwyycigccad" path="res://assets/character/2hp.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://kgro0e3kb8wc" path="res://assets/character/2hx.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+character_name = "浅见瞳"
+sprites = Dictionary[String, Texture2D]({
+"ax": ExtResource("2"),
+"ex": ExtResource("3"),
+"hp": ExtResource("4"),
+"hx": ExtResource("5")
+})

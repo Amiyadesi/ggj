@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=4 format=3 uid="uid://cirg1ans2yg3x"]
+
+[ext_resource type="Texture2D" uid="uid://dusdpcerlhpp" path="res://assets/character/7.png" id="1_eukl0"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="2_cum7i"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cum7i"]
+atlas = ExtResource("1_eukl0")
+region = Rect2(660, 96, 496, 502)
+
+[resource]
+script = ExtResource("2_cum7i")
+name = "这个世界关于“死亡”的规则"
+description = "在这个世界死亡，会被清空所有记忆，然后在新一轮的循环中重新开始监狱生活。"
+icon = SubResource("AtlasTexture_cum7i")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

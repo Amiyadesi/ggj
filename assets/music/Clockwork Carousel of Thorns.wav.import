@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://jpug3g04c0y0"
+path="res://.godot/imported/Clockwork Carousel of Thorns.wav-b0e1b486566fe196a52ac1d21f4c6178.sample"
+
+[deps]
+
+source_file="res://assets/music/Clockwork Carousel of Thorns.wav"
+dest_files=["res://.godot/imported/Clockwork Carousel of Thorns.wav-b0e1b486566fe196a52ac1d21f4c6178.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

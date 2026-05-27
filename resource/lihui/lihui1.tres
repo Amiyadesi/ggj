@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LiHui" load_steps=9 format=3 uid="uid://bb2hswpqwu7wf"]
+
+[ext_resource type="Script" uid="uid://bkw3jfnlhhb6f" path="res://resource/lihui.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://fsusjid3t7lo" path="res://assets/character/1ax.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dsl2w2irgqmp" path="res://assets/character/1ex.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b5baobo56141v" path="res://assets/character/1hp.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://w0grpl7slu5x" path="res://assets/character/1lh.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dxv68ocvpm8ch" path="res://assets/character/1sk.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://ba1478j7jlb47" path="res://assets/character/1zr.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ctnq85ea3rrlk" path="res://assets/character/1zz.png" id="8"]
+
+[resource]
+script = ExtResource("1")
+character_name = "雾岛莉亚"
+sprites = Dictionary[String, Texture2D]({
+"ax": ExtResource("2"),
+"ex": ExtResource("3"),
+"hp": ExtResource("4"),
+"lh": ExtResource("5"),
+"sk": ExtResource("6"),
+"zr": ExtResource("7"),
+"zz": ExtResource("8")
+})

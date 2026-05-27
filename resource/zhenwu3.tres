@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://btydqotnfuic3"]
+
+[ext_resource type="Texture2D" uid="uid://c0gnfksoxnmjn" path="res://assets/ui/meatsoup.png" id="1_6tiyi"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_hwbkq"]
+
+[resource]
+script = ExtResource("1_hwbkq")
+name = "蕾希的料理"
+description = "令人恶心的猛红的可疑食物。"
+icon = ExtResource("1_6tiyi")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

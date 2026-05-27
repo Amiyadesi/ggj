@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cu330wlap7es5"
+path="res://.godot/imported/Glass Cathedral.wav-2187574d6477f05d0bfbb7557d902d43.sample"
+
+[deps]
+
+source_file="res://assets/music/Glass Cathedral.wav"
+dest_files=["res://.godot/imported/Glass Cathedral.wav-2187574d6477f05d0bfbb7557d902d43.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

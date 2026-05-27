@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://daqs7dcl2aa33"]
+
+[ext_resource type="Texture2D" uid="uid://cctdrhadvv0xm" path="res://assets/bg/zhenwu1.jpg" id="1_advcb"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_feapb"]
+
+[resource]
+script = ExtResource("1_feapb")
+name = "露米留下的血字"
+description = "露米死前给我们留下的信息。"
+icon = ExtResource("1_advcb")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

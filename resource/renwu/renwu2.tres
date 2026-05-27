@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://b2mqja03vhon7"]
+
+[ext_resource type="Texture2D" uid="uid://3sfx471rubm1" path="res://assets/character/6justice.png" id="1_2ao4o"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_nl6pn"]
+
+[resource]
+script = ExtResource("1_nl6pn")
+name = "艾琳"
+description = "让某个没有生命的东西的时间静止"
+icon = ExtResource("1_2ao4o")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

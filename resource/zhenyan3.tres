@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZhenYan" load_steps=2 format=3 uid="uid://d03ya7eb46h2w"]
+
+[ext_resource type="Script" uid="uid://b2yya6ea35h0u" path="res://resource/zhenyan.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+zhenren_list = Array[String](["雾岛莉亚"])
+zhenyan_list = Array[String](["[color=lightblue]（总感觉有一种违和感…艾琳的推理的哪部分不够严谨呢？）[/color]"])
+zhuiwen_list = Dictionary[int, Dictionary]({
+0: {
+"作案的地点": "special_question_place",
+"作案的手法": "special_question_method",
+"作案的时间": "special_question_time"
+}
+})
+special_index = -1
+metadata/_custom_type_script = "uid://b2yya6ea35h0u"

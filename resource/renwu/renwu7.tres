@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://cuwanomyno2om"]
+
+[ext_resource type="Texture2D" uid="uid://b1dhhqudr11yh" path="res://assets/character/7world.png" id="1_4ga5b"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="2_ypeif"]
+
+[resource]
+script = ExtResource("2_ypeif")
+name = "蕾希"
+description = "温柔又礼貌"
+icon = ExtResource("1_4ga5b")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

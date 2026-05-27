@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LiHui" load_steps=6 format=3 uid="uid://cgsmh21cbm6o"]
+
+[ext_resource type="Script" uid="uid://bkw3jfnlhhb6f" path="res://resource/lihui.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtcneguhmdktx" path="res://assets/character/4ax.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://lb40xbrm8mjy" path="res://assets/character/4hp.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dx7geont5icv2" path="res://assets/character/4mt.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://doisvh4rrpgks" path="res://assets/character/4tp.png" id="5"]
+
+[resource]
+script = ExtResource("1")
+character_name = "米娜"
+sprites = Dictionary[String, Texture2D]({
+"ax": ExtResource("2"),
+"hp": ExtResource("3"),
+"mt": ExtResource("4"),
+"tp": ExtResource("5")
+})

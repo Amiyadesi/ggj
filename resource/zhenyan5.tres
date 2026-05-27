@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="ZhenYan" load_steps=3 format=3 uid="uid://b5q3o7j4m1od7"]
+
+[ext_resource type="Script" uid="uid://b2yya6ea35h0u" path="res://resource/zhenyan.gd" id="1_script"]
+[ext_resource type="Resource" uid="uid://daqs7dcl2aa33" path="res://resource/zhenwu4.tres" id="2_zhenwu4"]
+
+[resource]
+script = ExtResource("1_script")
+zhenren_list = Array[String](["索菲", "索菲", "浅见瞳", "浅见瞳", "索菲"])
+zhenyan_list = Array[String](["[color=purple]实际上，我觉得房间里太闷了，一直坐在大门口呼吸新鲜空气。[/color]", "[color=purple]我可不记得后来你有回房间。[/color]", "[color=pink]欸……?索菲小姐是说没看到我吗……但我确实待在自己的房间里。[/color]", "[color=pink]……抱歉，索菲小姐，虽然我不记得回去的时候有没有看到你，但是，我们也不能确定你当时一定就坐在门口……对吧？[/color]", "[color=purple]原来如此，确实是没有人能证明我坐在门口呢。那我们就都没有不在场证明了。[/color]"])
+zhuiwen_list = Dictionary[int, Dictionary]({
+0: {
+"_disabled": "没有追问的必要"
+},
+1: {
+"_disabled": "没有追问的必要"
+},
+2: {
+"（追问）米娜小姐，你后来出去的时候，有看到房间里的瞳吗？": "zhuiwen5_2"
+},
+3: {
+"_disabled": "没有追问的必要"
+},
+4: {
+"（伪证）「浅见瞳小姐，当时我有在喊你。」": "weizheng5_4"
+}
+})
+special_index = 4
+needed_zhenwu = ExtResource("2_zhenwu4")
+metadata/_custom_type_script = "uid://b2yya6ea35h0u"

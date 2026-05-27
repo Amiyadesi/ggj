@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://bjimmd1doo5nw"]
+
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_ipf1y"]
+[ext_resource type="Texture2D" uid="uid://dypep3vh83n60" path="res://assets/character/4magician.png" id="1_vim4y"]
+
+[resource]
+script = ExtResource("1_ipf1y")
+name = "米娜"
+description = "可以快速用魔法把一个物体制作成另一个物体 比如说把一堆废铁制作成某种工具"
+icon = ExtResource("1_vim4y")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

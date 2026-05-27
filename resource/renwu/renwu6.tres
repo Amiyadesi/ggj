@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://cnutfcchol6ox"]
+
+[ext_resource type="Texture2D" uid="uid://c8uy8n3g8x3w8" path="res://assets/character/3deval.png" id="1_41hko"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="2_lqqxj"]
+
+[resource]
+script = ExtResource("2_lqqxj")
+name = "露米"
+description = "等价交换的能力 露米可以和他人强制交换价值相近的两个事物"
+icon = ExtResource("1_41hko")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

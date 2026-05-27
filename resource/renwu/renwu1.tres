@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=3 format=3 uid="uid://cy3enp4l7783a"]
+
+[ext_resource type="Texture2D" uid="uid://c6xvwrargbuvl" path="res://assets/character/1lovers.png" id="1_26p84"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_xglyx"]
+
+[resource]
+script = ExtResource("1_xglyx")
+name = "雾岛莉亚"
+description = "雾岛莉亚持有“恋人”面具，核心能力为“魅力诱导”：她说的话对方都会情不自禁尽可能听从，但是当意志坚定的时候也是能违反季澪的话的。 "
+icon = ExtResource("1_26p84")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

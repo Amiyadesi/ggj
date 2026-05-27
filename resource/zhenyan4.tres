@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ZhenYan" load_steps=3 format=3 uid="uid://cuyw6tx3lv0ie"]
+
+[ext_resource type="Resource" uid="uid://clbqnilu1wam1" path="res://resource/zhenwu5.tres" id="1_c51bu"]
+[ext_resource type="Script" uid="uid://b2yya6ea35h0u" path="res://resource/zhenyan.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+zhenren_list = Array[String](["雾岛莉亚", "索菲", "米娜", "索菲"])
+zhenyan_list = Array[String](["[color=cyan]会不会是凶手可能使用了某种机关，让图书馆自动起火？[/color]", "[color=purple]啊哈！说起机关，米娜那家伙的魔法不是最擅长制造这些东西了吗！[/color]", "[color=gold]都说了！不是我干的！[/color]", "[color=purple]不过就算用魔法，也做不出一台能自动打火的机器吧。你难道指望这个笨蛋会造这么复杂的器械吗？[/color]"])
+zhuiwen_list = Dictionary[int, Dictionary]({
+0: {
+"_disabled": "没有追问的必要"
+},
+1: {
+"_disabled": "没有追问的必要"
+},
+2: {
+"_disabled": "没有追问的必要"
+},
+3: {
+"（反驳）不需要复杂的机器": "zhuiwen4_3"
+}
+})
+special_index = 3
+needed_zhenwu = ExtResource("1_c51bu")
+metadata/_custom_type_script = "uid://b2yya6ea35h0u"

@@ -1,0 +1,2450 @@
+[gd_scene load_steps=125 format=3 uid="uid://bk3iy0xf47nyv"]
+
+[ext_resource type="Script" uid="uid://cwuyr400gviwk" path="res://scene/game/game.gd" id="1_8xedm"]
+[ext_resource type="Resource" uid="uid://c8bffp57hrxac" path="res://dialogue/start.dialogue" id="2_0nkex"]
+[ext_resource type="Script" uid="uid://bnewlr886g6kd" path="res://scene/game/ui/zhen_yan.gd" id="2_0tn4t"]
+[ext_resource type="Resource" uid="uid://df1tk1wcybqwn" path="res://dialogue/zhenyan1.dialogue" id="2_pw1yp"]
+[ext_resource type="Script" uid="uid://bkw3jfnlhhb6f" path="res://resource/lihui.gd" id="3_d5h2i"]
+[ext_resource type="PackedScene" uid="uid://yus1loxriev2" path="res://dialogue/balloon.tscn" id="3_l2vx3"]
+[ext_resource type="Resource" uid="uid://d2gyeribst4ye" path="res://resource/zhenyan1.tres" id="4_zhenyan"]
+[ext_resource type="Script" uid="uid://bdwqgl0ab4rei" path="res://scene/game/ui/human_texture.gd" id="5_37s5a"]
+[ext_resource type="Resource" uid="uid://c6euvi5gkj8cp" path="res://resource/lihui/lihui5.tres" id="5_ey85o"]
+[ext_resource type="Script" uid="uid://csayqceck1paj" path="res://scene/game/ui/shake_camera.gd" id="5_tr56l"]
+[ext_resource type="Script" uid="uid://ci8xinhkkxdmi" path="res://scene/game/ui/history.gd" id="7_5nn1g"]
+[ext_resource type="Resource" uid="uid://bb2hswpqwu7wf" path="res://resource/lihui/lihui1.tres" id="7_d5h2i"]
+[ext_resource type="Script" uid="uid://7iufx2edkh8c" path="res://scene/game/ui/prove.gd" id="8_7d2hf"]
+[ext_resource type="Script" uid="uid://bms77fcoe2w76" path="res://scene/game/ui/setting.gd" id="9_c7fbu"]
+[ext_resource type="Resource" uid="uid://cgsmh21cbm6o" path="res://resource/lihui/lihui4.tres" id="9_ey85o"]
+[ext_resource type="Resource" uid="uid://dcuqp5tndve6" path="res://resource/lihui/lihui2.tres" id="9_t35ln"]
+[ext_resource type="Texture2D" uid="uid://bf5y0bhycjt4g" path="res://scene/Transition/transition_pattern/1.png" id="10_8u7u6"]
+[ext_resource type="Shader" uid="uid://del4sh1frxr0k" path="res://resource/shader/grey.gdshader" id="10_osgb2"]
+[ext_resource type="PackedScene" uid="uid://bs44w8vk8camh" path="res://scene/game/ui/prove_solt.tscn" id="10_v4hye"]
+[ext_resource type="Texture2D" uid="uid://d22ll2nyg8pfv" path="res://assets/bg/shenpan.png" id="11_2h8y6"]
+[ext_resource type="Shader" uid="uid://bmvik03k16ox1" path="res://scene/game/shader/eyes.gdshader" id="11_4auim"]
+[ext_resource type="Resource" uid="uid://b1hqrr4qchoqx" path="res://resource/lihui/lihui3.tres" id="11_d5h2i"]
+[ext_resource type="Resource" uid="uid://dmur270vpuwg7" path="res://resource/lihui/lihui6.tres" id="11_efkk3"]
+[ext_resource type="Resource" uid="uid://b3mrif2fov8ub" path="res://resource/lihui/lihui7.tres" id="13_t35ln"]
+[ext_resource type="Texture2D" uid="uid://doisvh4rrpgks" path="res://assets/character/4tp.png" id="17_0hlug"]
+[ext_resource type="AudioStream" uid="uid://7sr0qgw4k1av" path="res://assets/sound/1fds.mp3" id="17_cm045"]
+[ext_resource type="Texture2D" uid="uid://dxwhrft0ivko3" path="res://assets/character/1zhichu.png" id="17_kw3b2"]
+[ext_resource type="Shader" uid="uid://cbxibr7o3glbt" path="res://scene/Transition/Dissolve2d.gdshader" id="17_t35ln"]
+[ext_resource type="Texture2D" uid="uid://c3wvqftdcbr1r" path="res://scene/Transition/transition_pattern/7.png" id="18_efkk3"]
+[ext_resource type="Shader" uid="uid://3gx2rtcs6omf" path="res://scene/game/shader/star.gdshader" id="19_7yvv2"]
+[ext_resource type="Texture2D" uid="uid://b1dhhqudr11yh" path="res://assets/character/7world.png" id="20_vbxc3"]
+[ext_resource type="Script" uid="uid://cphg1qwsu5oep" path="res://scene/game/saveable/vfx_saveable.gd" id="21_fgo0e"]
+[ext_resource type="Resource" uid="uid://cy3enp4l7783a" path="res://resource/renwu/renwu1.tres" id="21_req8m"]
+[ext_resource type="Resource" uid="uid://b2mqja03vhon7" path="res://resource/renwu/renwu2.tres" id="23_4auim"]
+[ext_resource type="Resource" uid="uid://bjimmd1doo5nw" path="res://resource/renwu/renwu3.tres" id="25_vbxc3"]
+[ext_resource type="Resource" uid="uid://dv8d8p74c5unb" path="res://resource/renwu/renwu4.tres" id="26_2k6mr"]
+[ext_resource type="Script" uid="uid://bcc0wdvxt5xfk" path="res://scene/game/saveable/zhen_yan_saveable.gd" id="27_cl4qa"]
+[ext_resource type="Resource" uid="uid://wkhkoc6tq1s8" path="res://resource/renwu/renwu5.tres" id="27_tyrbm"]
+[ext_resource type="Texture2D" uid="uid://dxv68ocvpm8ch" path="res://assets/character/1sk.png" id="28_cl4qa"]
+[ext_resource type="Resource" uid="uid://cnutfcchol6ox" path="res://resource/renwu/renwu6.tres" id="28_extmi"]
+[ext_resource type="Resource" uid="uid://cuwanomyno2om" path="res://resource/renwu/renwu7.tres" id="29_ey85o"]
+[ext_resource type="Texture2D" uid="uid://bw8noh1wr6xs7" path="res://assets/ui/paper_texture.png" id="30_2h8y6"]
+[ext_resource type="Texture2D" uid="uid://ba7504xqm1m02" path="res://assets/ui/prove.png" id="40_0nkex"]
+[ext_resource type="Script" uid="uid://crom0axlksgyi" path="res://scene/game/ui/map.gd" id="40_ersld"]
+[ext_resource type="Texture2D" uid="uid://m1fqysu13f3x" path="res://assets/bg/church.png" id="41_34hgw"]
+[ext_resource type="Script" uid="uid://c3x1b7ei1opmj" path="res://scene/game/ui/zhenwu_saveable.gd" id="41_cl4qa"]
+[ext_resource type="Shader" uid="uid://c7fcyoelhr3nn" path="res://scene/game/shader/3dcard.gdshader" id="41_hddrd"]
+[ext_resource type="Script" uid="uid://defttva5mrsif" path="res://scene/game/saveable/map_saveable.gd" id="45_2h8y6"]
+[ext_resource type="Shader" uid="uid://c3rdp4e6mcbry" path="res://resource/shader/noise_bg.gdshader" id="46_mmq3w"]
+[ext_resource type="PackedScene" uid="uid://bc5dyev8yknd7" path="res://scene/ui/volume_slider.tscn" id="47_fgo0e"]
+[ext_resource type="Script" uid="uid://dnjdhwmavbi16" path="res://scene/game/saveable/game_saveable.gd" id="48_mmq3w"]
+[ext_resource type="PackedScene" uid="uid://dssid7iw4aqb6" path="res://scene/ui/shader_button.tscn" id="52_cm045"]
+[ext_resource type="Script" uid="uid://cs80updtuvdd2" path="res://scene/game/diaocha.gd" id="52_kw3b2"]
+[ext_resource type="Script" uid="uid://dewwhpgvcj4x0" path="res://scene/game/ed.gd" id="54_grfc0"]
+[ext_resource type="Texture2D" uid="uid://c6xvwrargbuvl" path="res://assets/character/1lovers.png" id="55_tlry5"]
+
+[sub_resource type="Animation" id="Animation_tr56l"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ArtFont:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("QuestOpen/Label:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(521, 399)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("QuestOpen/Label2:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(987, 399)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("QuestOpen/TextureRect:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-105, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("QuestOpen/TextureRect2:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1086, 540)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("QuestOpen:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("BackDeal:material:shader_parameter/percent")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("eye:material:shader_parameter/open_amount")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Transition:material:shader_parameter/dissolve_amount")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Line2D:points")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [PackedVector2Array(74, 22, -21, 35)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Line2D/GPUParticles2D:emitting")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Texture:scale")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Texture:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(752, 410.5)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Texture:texture")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Texture:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("ArtFont:scale")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("ArtFont:position")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-479.99994, 0)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("ArtFont:material:shader_parameter/y_rot")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Line2D:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("AudioStreamPlayer:stream")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+
+[sub_resource type="Animation" id="Animation_0hlug"]
+resource_name = "big_face"
+length = 1.2
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Texture:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.7, 0.9, 1.1),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(-528, 70), Vector2(-528, -219), Vector2(-528, -45)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Texture:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.7),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("17_0hlug")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Texture:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.7),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.878, 1.878)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Texture:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.1, 1.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xx4si"]
+resource_name = "close_back_deal"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BackDeal:material:shader_parameter/percent")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [0.999999977648, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_hddrd"]
+resource_name = "give_book"
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Texture:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.3, 0.5, 1),
+"transitions": PackedFloat32Array(-2, -2, -2, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(2, 2), Vector2(1, 1), Vector2(1, 1), Vector2(0.3, 0.3)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Texture:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(752, 410.5), Vector2(1217, 919)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../UiButton/OpenProveButton")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"show"
+}]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Texture:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("40_0nkex"), null]
+}
+
+[sub_resource type="Animation" id="Animation_osgb2"]
+resource_name = "back_deal"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BackDeal:material:shader_parameter/percent")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [0.0, 0.999999977648]
+}
+
+[sub_resource type="Animation" id="Animation_oixtr"]
+resource_name = "art_font"
+length = 2.0
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ArtFont:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.6),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 1,
+"values": [ExtResource("17_kw3b2"), null]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ArtFont:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.35, 1.2, 1.6),
+"transitions": PackedFloat32Array(-2, -2, -2, -2),
+"update": 0,
+"values": [Vector2(0.5, 0.5), Vector2(1, 1), Vector2(1, 1), Vector2(1e-05, 1e-05)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ArtFont:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.35, 1.2, 1.6),
+"transitions": PackedFloat32Array(-2, -2, -2, -2),
+"update": 0,
+"values": [Vector2(-479.99994, 0), Vector2(0, 0), Vector2(0, 0), Vector2(480, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ArtFont:material:shader_parameter/y_rot")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.19999996, 0.35, 0.79999995, 1.2, 1.4000001, 1.6),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2, -2, -2),
+"update": 0,
+"values": [0.0, 180.0, 0.0, 90.000012825, 0.0, 180.0, 0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Line2D:points")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(-0.0018686056, 0.34999996, 1.2, 1.5981315),
+"transitions": PackedFloat32Array(-2, -2, -2, -2),
+"update": 0,
+"values": [PackedVector2Array(46, 172, -113, 212), PackedVector2Array(2361, -414, -113, 212), PackedVector2Array(2361, -414, -113, 212), PackedVector2Array(2361, -414, 2127, -357)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Line2D:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1.5500001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("AudioStreamPlayer:stream")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.2, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("17_cm045"), null]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("AudioStreamPlayer:playing")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.2),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_0nkex"]
+resource_name = "zhansha"
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Line2D:points")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.10000001, 0.19999997, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [PackedVector2Array(74, 22, -21, 35), PackedVector2Array(1646, -249, 478, -49), PackedVector2Array(2633, -419, 1400, -213), PackedVector2Array(2633, -419, 2041, -320)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Line2D")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Line2D/GPUParticles2D:emitting")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.05),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Line2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_mq16h"]
+resource_name = "zhenyan"
+length = 2.7
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("QuestOpen/Label:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.6, 1.1, 1.6, 2.1000001),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(521, -292), Vector2(521, 399), Vector2(521, 399), Vector2(521, 1090)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("QuestOpen/Label2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.6, 1.1, 1.6, 2.1000001),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(987, 1090), Vector2(987, 399), Vector2(987, 399), Vector2(987, -289)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("QuestOpen/TextureRect:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 2.2, 2.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-913, 0), Vector2(-105, 0), Vector2(-105, 0), Vector2(-901, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("QuestOpen/TextureRect2:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 2.2, 2.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1913, 540), Vector2(1086, 540), Vector2(1086, 540), Vector2(1910, 540)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("QuestOpen:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 2.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0tn4t"]
+_data = {
+&"RESET": SubResource("Animation_tr56l"),
+&"big_face": SubResource("Animation_0hlug"),
+&"close_back_deal": SubResource("Animation_xx4si"),
+&"give_book": SubResource("Animation_hddrd"),
+&"open_back_deal": SubResource("Animation_osgb2"),
+&"taluo": SubResource("Animation_oixtr"),
+&"zhansha": SubResource("Animation_0nkex"),
+&"zhenyan": SubResource("Animation_mq16h")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vbxc3"]
+shader = ExtResource("11_4auim")
+shader_parameter/open_amount = 0.0
+shader_parameter/edge_blur_amount = 0.16999999620016
+shader_parameter/color = Color(0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7yvv2"]
+shader = ExtResource("17_t35ln")
+shader_parameter/dissolve_texture = ExtResource("18_efkk3")
+shader_parameter/dissolve_amount = 0.0
+shader_parameter/fade_color = Color(0, 0, 0, 1)
+shader_parameter/fade = false
+shader_parameter/inverted = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0nkex"]
+shader = ExtResource("19_7yvv2")
+shader_parameter/horizontalMovement = 0.1
+shader_parameter/verticalMovement = 0.1
+shader_parameter/frequencyStar = 0.1
+shader_parameter/sizeStar = 100.0
+shader_parameter/brightnessStar = 3.0
+shader_parameter/shineFrequencyStar = 8.0
+shader_parameter/transparencyStar = 0.0
+shader_parameter/starIterations = 3
+shader_parameter/frequencyBgStar = 0.996
+shader_parameter/shineFrequencyBgStar = 1.0
+shader_parameter/transparencyBgStar = 0.0
+shader_parameter/colorBackground = Color(0.05, 0.04, 0.2, 1)
+shader_parameter/transparencyBackground = 0.0
+shader_parameter/seed = 0.0
+
+[sub_resource type="Gradient" id="Gradient_cl4qa"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_kw3b2"]
+gradient = SubResource("Gradient_cl4qa")
+width = 3
+height = 4
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Curve" id="Curve_7yvv2"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_0nkex"]
+curve = SubResource("Curve_7yvv2")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ersld"]
+particle_flag_disable_z = true
+angle_min = -179.99998
+angle_max = 180.00002
+angle_curve = SubResource("CurveTexture_0nkex")
+spread = 180.0
+initial_velocity_min = 100.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 294, 0)
+damping_min = 40.0
+damping_max = 40.0
+scale_min = 26.38
+scale_max = 50.0
+color = Color(0, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0hlug"]
+shader = ExtResource("41_hddrd")
+shader_parameter/fov = 1.0
+shader_parameter/cull_back = false
+shader_parameter/y_rot = 0.0
+shader_parameter/x_rot = 0.0
+shader_parameter/inset = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xx4si"]
+shader = ExtResource("10_osgb2")
+shader_parameter/percent = 0.0
+shader_parameter/start_point = Vector2(0.5, 0.5)
+shader_parameter/viewport_size = Vector2(1920, 1080)
+shader_parameter/radius = 0.0
+shader_parameter/is_grey = false
+shader_parameter/tiling = Vector2(1, 1)
+
+[sub_resource type="Theme" id="Theme_5nn1g"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0tn4t"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cm045"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.5176471, 0.5176471, 0.5176471, 0.38431373)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_grfc0"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.28627452)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tlry5"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.585062, 0.585062, 0.58506197, 0.3882353)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q3obi"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.5176471, 0.5176471, 0.5176471, 0.38431373)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="Animation" id="Animation_kw3b2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VBoxContainer:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Panel:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_cl4qa"]
+resource_name = "in"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -0.30892327]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.10000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VBoxContainer:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.10000001, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Panel:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0hlug"]
+_data = {
+&"RESET": SubResource("Animation_kw3b2"),
+&"in": SubResource("Animation_cl4qa")
+}
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cl4qa"]
+texture = ExtResource("30_2h8y6")
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_v4hye"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+color = Color(1, 1, 1, 1)
+grow_begin = -82.0
+grow_end = -82.0
+thickness = 3
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0hlug"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cm045"]
+texture = SubResource("CompressedTexture2D_0hlug")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_grfc0"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tlry5"]
+texture = SubResource("CompressedTexture2D_grfc0")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_q3obi"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uisvc"]
+texture = SubResource("CompressedTexture2D_q3obi")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0sq1c"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k8elq"]
+texture = SubResource("CompressedTexture2D_0sq1c")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7hnfy"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_beweo"]
+texture = SubResource("CompressedTexture2D_7hnfy")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6gorh"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c4s5e"]
+texture = SubResource("CompressedTexture2D_6gorh")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_spvk3"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ip5mc"]
+texture = SubResource("CompressedTexture2D_spvk3")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_m6lh5"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ni6p8"]
+texture = SubResource("CompressedTexture2D_m6lh5")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_x7bkt"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1i5ce"]
+texture = SubResource("CompressedTexture2D_x7bkt")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h3b7f"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ni1nw"]
+texture = SubResource("CompressedTexture2D_h3b7f")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wlys1"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plhve"]
+texture = SubResource("CompressedTexture2D_wlys1")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vowhk"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0ljif"]
+texture = SubResource("CompressedTexture2D_vowhk")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_y0y5h"]
+load_path = "res://.godot/imported/simple.png-8c82be2d5c6b719826169debd2a5efca.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_721q3"]
+texture = SubResource("CompressedTexture2D_y0y5h")
+
+[sub_resource type="Animation" id="Animation_uisti"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("StateButton:disabled")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("DetailButton:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ProveButton:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ReturnButton:disabled")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("PanelContainer:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("HBoxContainer2:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("HBoxContainer:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("HBoxContainer3:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_7utin"]
+resource_name = "change_state"
+length = 0.5
+step = 0.1
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.25),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_change_state_visual"
+}]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StateButton:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 1,
+"values": [true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("DetailButton:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ProveButton:disabled")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ReturnButton:disabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 1,
+"values": [true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("PanelContainer:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("HBoxContainer2:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("HBoxContainer:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("HBoxContainer3:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1e-05, 1), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_h3b7f"]
+resource_name = "in"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PanelContainer:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("HBoxContainer2:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("HBoxContainer:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("HBoxContainer3:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(1e-05, 1), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_uisti"]
+_data = {
+&"RESET": SubResource("Animation_uisti"),
+&"change_state": SubResource("Animation_7utin"),
+&"in": SubResource("Animation_h3b7f")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_267do"]
+shader = ExtResource("41_hddrd")
+shader_parameter/fov = 1.0
+shader_parameter/cull_back = false
+shader_parameter/y_rot = 22.941009639697512
+shader_parameter/x_rot = 15.882009304395012
+shader_parameter/inset = 1.0
+
+[sub_resource type="Animation" id="Animation_34hgw"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(192, 216)]
+}
+
+[sub_resource type="Animation" id="Animation_ni1nw"]
+resource_name = "in"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16, 0.2),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(192, 1083), Vector2(192, 155), Vector2(192, 216)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wlys1"]
+_data = {
+&"RESET": SubResource("Animation_34hgw"),
+&"in": SubResource("Animation_ni1nw")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y0y5h"]
+shader = ExtResource("46_mmq3w")
+shader_parameter/colorMode = 2
+shader_parameter/color = Color(0.22013584, 0.0003222835, 0.60240406, 1)
+shader_parameter/timescale = 0.2
+shader_parameter/hScrollSpeedFactor = 0.0
+shader_parameter/vScrollSpeedFactor = -1.0
+shader_parameter/entropyFactor = 1.0
+shader_parameter/sharpness = 100.0
+shader_parameter/decrease_alpha = 0.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_721q3"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+skew = Vector2(-1, 0)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cl4qa"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.6)
+skew = Vector2(-1, 0)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kw3b2"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.225, 0.225, 0.225, 0.6)
+skew = Vector2(-1, 0)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0hlug"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.75)
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+corner_detail = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8xedm")
+dialogue_resource = ExtResource("2_0nkex")
+_camera_offset = Vector2(896, 1200)
+lihui_map = Dictionary[int, ExtResource("3_d5h2i")]({
+1: ExtResource("7_d5h2i"),
+2: ExtResource("9_t35ln"),
+3: ExtResource("11_d5h2i"),
+4: ExtResource("9_ey85o"),
+5: ExtResource("5_ey85o"),
+6: ExtResource("11_efkk3"),
+7: ExtResource("13_t35ln")
+})
+
+[node name="Bg" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MiddleTexture" type="TextureRect" parent="Bg"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(960, 540)
+texture = ExtResource("11_2h8y6")
+expand_mode = 1
+
+[node name="MiddlePoint" type="Control" parent="Bg"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 960.0
+offset_top = 540.0
+offset_right = 960.0
+offset_bottom = 540.0
+
+[node name="Human1" type="TextureRect" parent="Bg"]
+layout_mode = 0
+offset_left = -662.0
+offset_top = -420.0
+offset_right = 1130.0
+offset_bottom = 1980.0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(896, 1200)
+script = ExtResource("5_37s5a")
+focused_scale = 1.4
+unfocused_scale = 1.4
+unfocused_alpha = 1.0
+focus_duration = 0.1
+
+[node name="Human2" type="TextureRect" parent="Bg"]
+layout_mode = 0
+offset_left = -189.0
+offset_top = -420.0
+offset_right = 1603.0
+offset_bottom = 1980.0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(896, 1200)
+script = ExtResource("5_37s5a")
+focused_scale = 1.4
+unfocused_scale = 1.4
+unfocused_alpha = 1.0
+focus_duration = 0.1
+
+[node name="Human3" type="TextureRect" parent="Bg"]
+layout_mode = 0
+offset_left = 284.0
+offset_top = -420.0
+offset_right = 2076.0
+offset_bottom = 1980.0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(896, 1200)
+script = ExtResource("5_37s5a")
+focused_scale = 1.4
+unfocused_scale = 1.4
+unfocused_alpha = 1.0
+focus_duration = 0.1
+
+[node name="Human4" type="TextureRect" parent="Bg"]
+layout_mode = 0
+offset_left = 757.0
+offset_top = -420.0
+offset_right = 2549.0
+offset_bottom = 1980.0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(896, 1200)
+script = ExtResource("5_37s5a")
+focused_scale = 1.4
+unfocused_scale = 1.4
+unfocused_alpha = 1.0
+focus_duration = 0.1
+
+[node name="Human5" type="TextureRect" parent="Bg"]
+layout_mode = 0
+offset_left = 1230.0
+offset_top = -420.0
+offset_right = 3022.0
+offset_bottom = 1980.0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(896, 1200)
+script = ExtResource("5_37s5a")
+focused_scale = 1.4
+unfocused_scale = 1.4
+unfocused_alpha = 1.0
+focus_duration = 0.1
+
+[node name="VFX" type="CanvasLayer" parent="."]
+layer = 99
+
+[node name="Node" type="Node" parent="VFX"]
+script = ExtResource("21_fgo0e")
+node_uuid = "vfx"
+is_static = true
+
+[node name="ColorRect" type="ColorRect" parent="VFX"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="QuestOpen" type="Control" parent="VFX"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="VFX/QuestOpen"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -105.0
+offset_right = -105.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+expand_mode = 1
+
+[node name="Label" type="RichTextLabel" parent="VFX/QuestOpen"]
+layout_mode = 0
+offset_left = 521.0
+offset_top = 399.0
+offset_right = 933.0
+offset_bottom = 681.00037
+theme_override_colors/default_color = Color(0.99215686, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_font_sizes/bold_italics_font_size = 182
+theme_override_font_sizes/italics_font_size = 186
+bbcode_enabled = true
+text = "[i]询问"
+
+[node name="Label2" type="RichTextLabel" parent="VFX/QuestOpen"]
+layout_mode = 0
+offset_left = 987.0
+offset_top = 399.0
+offset_right = 1399.0
+offset_bottom = 680.99963
+theme_override_colors/default_color = Color(0.99215686, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_font_sizes/bold_italics_font_size = 182
+theme_override_font_sizes/italics_font_size = 186
+bbcode_enabled = true
+text = "[i]开始"
+
+[node name="TextureRect2" type="TextureRect" parent="VFX/QuestOpen"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 126.0
+offset_right = 126.005615
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+expand_mode = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="VFX"]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VFX"]
+libraries = {
+&"": SubResource("AnimationLibrary_0tn4t")
+}
+
+[node name="eye" type="ColorRect" parent="VFX"]
+material = SubResource("ShaderMaterial_vbxc3")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.1955451, 0.1955451, 0.19554508, 1)
+
+[node name="Transition" type="ColorRect" parent="VFX"]
+material = SubResource("ShaderMaterial_7yvv2")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Line2D" type="Line2D" parent="VFX"]
+visible = false
+material = SubResource("ShaderMaterial_0nkex")
+position = Vector2(-87, 604)
+points = PackedVector2Array(74, 22, -21, 35)
+width = 100.0
+default_color = Color(6.58796, 6.58796, 6.58796, 1)
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="VFX/Line2D"]
+position = Vector2(1394, -242)
+emitting = false
+amount = 60
+texture = SubResource("GradientTexture2D_kw3b2")
+one_shot = true
+explosiveness = 0.8
+process_material = SubResource("ParticleProcessMaterial_ersld")
+
+[node name="Texture" type="TextureRect" parent="VFX"]
+z_index = -1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -208.0
+offset_top = -129.5
+offset_right = 1584.0012
+offset_bottom = 2270.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1e-05, 1e-05)
+pivot_offset = Vector2(208, 129.5)
+mouse_filter = 2
+
+[node name="ArtFont" type="TextureRect" parent="VFX"]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_0hlug")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -479.99994
+offset_right = -479.99658
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1e-05, 1e-05)
+pivot_offset = Vector2(960, 540)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BackDeal" type="ColorRect" parent="VFX"]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_xx4si")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="History" type="CanvasLayer" parent="."]
+layer = 200
+visible = false
+script = ExtResource("7_5nn1g")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="History"]
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_5nn1g")
+theme_override_styles/panel = SubResource("StyleBoxFlat_0tn4t")
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="History/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="History/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.4
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="History/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="HistoryLine" type="RichTextLabel" parent="History/ScrollContainer/VBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 40
+theme_override_font_sizes/bold_font_size = 60
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
+
+[node name="Label" type="Label" parent="History/ScrollContainer/VBoxContainer/VBoxContainer"]
+modulate = Color(0.76157635, 0.33056125, 0.30020806, 1)
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.27
+theme_override_font_sizes/font_size = 55
+text = "~目击到的事~"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="History/ScrollContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+text = "——————————————————————————————————————————————————————————————————————"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control3" type="Control" parent="History/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+mouse_filter = 2
+
+[node name="Control2" type="Control" parent="History/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+mouse_filter = 2
+
+[node name="ReturnButton" parent="History" instance=ExtResource("52_cm045")]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_top = -85.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 56
+text = "返回"
+
+[node name="ZhenYan" type="CanvasLayer" parent="."]
+layer = 101
+visible = false
+script = ExtResource("2_0tn4t")
+dialogue_resource = ExtResource("2_pw1yp")
+dialogue_balloon = ExtResource("3_l2vx3")
+current_zhenyan_resource = ExtResource("4_zhenyan")
+
+[node name="ZhuiWen" type="Control" parent="ZhenYan"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="ZhenYan/ZhuiWen"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="ZhenYan/ZhuiWen"]
+layout_mode = 0
+offset_left = 1291.0
+offset_top = -314.0
+offset_right = 3083.0
+offset_bottom = 2086.0
+pivot_offset = Vector2(1792, 2400)
+mouse_filter = 2
+texture = ExtResource("28_cl4qa")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ZhenYan/ZhuiWen"]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 883.0
+offset_top = 110.0
+offset_right = 1383.0
+offset_bottom = 310.0
+
+[node name="ButtonTemple" type="Button" parent="ZhenYan/ZhuiWen/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 200)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_cm045")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_grfc0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tlry5")
+theme_override_styles/focus = SubResource("StyleBoxFlat_q3obi")
+text = "开始游戏"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ZhenYan/ZhuiWen"]
+libraries = {
+&"": SubResource("AnimationLibrary_0hlug")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="ZhenYan/ZhuiWen"]
+
+[node name="Node" type="Node" parent="ZhenYan"]
+script = ExtResource("27_cl4qa")
+node_uuid = "zhenyan"
+is_static = true
+
+[node name="Last" parent="ZhenYan" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1326.0
+offset_top = 640.0
+offset_right = 1541.0
+offset_bottom = 750.0
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 61
+text = "上一句"
+
+[node name="Prove" type="CanvasLayer" parent="." node_paths=PackedStringArray("zhen_yan_screen")]
+layer = 130
+visible = false
+script = ExtResource("8_7d2hf")
+zhen_yan_screen = NodePath("../ZhenYan")
+
+[node name="PanelContainer" type="PanelContainer" parent="Prove"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(960, 540)
+theme_override_styles/panel = SubResource("StyleBoxTexture_cl4qa")
+
+[node name="MarginContainer" type="MarginContainer" parent="Prove/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 150
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 190
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Prove/PanelContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Prove/PanelContainer/MarginContainer/HBoxContainer"]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NameLabel" type="Label" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "OWO的内裤"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_v4hye")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Control" type="Control" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.6
+
+[node name="DescriptionLabel" type="Label" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 26
+text = "OWO的内裤，看上去三天没洗了，散发出不可名状的味道"
+autowrap_mode = 3
+
+[node name="Control2" type="Control" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.6
+
+[node name="SpecialProveSolt" parent="Prove/PanelContainer/MarginContainer/HBoxContainer" instance=ExtResource("10_v4hye")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_cm045")
+
+[node name="MarginContainer" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/SpecialProveSolt" index="0"]
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="TextureRect" parent="Prove/PanelContainer/MarginContainer/HBoxContainer/SpecialProveSolt/MarginContainer" index="0"]
+z_index = 5
+texture = ExtResource("20_vbxc3")
+
+[node name="HBoxContainer2" type="TextureRect" parent="Prove"]
+anchors_preset = -1
+anchor_top = 0.606
+anchor_right = 1.0
+anchor_bottom = 0.653
+offset_top = 271.52002
+offset_bottom = 370.75977
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(960, 75)
+texture = ExtResource("10_8u7u6")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Prove"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -137.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(960, 75)
+
+[node name="ProveSoltContainer" type="HBoxContainer" parent="Prove/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 29
+alignment = 1
+
+[node name="ProveSolt" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_tlry5")
+
+[node name="ProveSolt1" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_uisvc")
+renwu_resource = ExtResource("21_req8m")
+
+[node name="ProveSolt2" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_k8elq")
+renwu_resource = ExtResource("23_4auim")
+
+[node name="ProveSolt3" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_beweo")
+renwu_resource = ExtResource("25_vbxc3")
+
+[node name="ProveSolt4" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_c4s5e")
+renwu_resource = ExtResource("26_2k6mr")
+
+[node name="ProveSolt5" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ip5mc")
+renwu_resource = ExtResource("27_tyrbm")
+
+[node name="ProveSolt6" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ni6p8")
+renwu_resource = ExtResource("28_extmi")
+
+[node name="ProveSolt7" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_1i5ce")
+renwu_resource = ExtResource("29_ey85o")
+
+[node name="ProveSolt8" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ni1nw")
+
+[node name="ProveSolt9" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_plhve")
+
+[node name="ProveSolt10" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_0ljif")
+
+[node name="ProveSolt11" parent="Prove/HBoxContainer/ProveSoltContainer" instance=ExtResource("10_v4hye")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_721q3")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Prove"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -150.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(960, 75)
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Prove/HBoxContainer3"]
+custom_minimum_size = Vector2(128, 154.395)
+layout_mode = 2
+texture = ExtResource("30_2h8y6")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Prove/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 29
+alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="Prove/HBoxContainer3"]
+custom_minimum_size = Vector2(128, 154.395)
+layout_mode = 2
+texture = ExtResource("30_2h8y6")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="Prove/HBoxContainer3"]
+custom_minimum_size = Vector2(2.96, 0)
+layout_mode = 2
+
+[node name="StateButton" parent="Prove" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1143.0
+offset_right = 1263.0
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 56
+text = "人物"
+
+[node name="DetailButton" parent="Prove" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1362.0
+offset_right = 1482.0
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 56
+text = "详细"
+
+[node name="ProveButton" parent="Prove" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1581.0
+offset_right = 1701.0
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 56
+text = "举证"
+
+[node name="ReturnButton" parent="Prove" instance=ExtResource("52_cm045")]
+offset_left = 1800.0
+offset_right = 1920.0
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 56
+text = "退出"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Prove"]
+libraries = {
+&"": SubResource("AnimationLibrary_uisti")
+}
+
+[node name="Node" type="Node" parent="Prove" node_paths=PackedStringArray("prove")]
+script = ExtResource("41_cl4qa")
+prove = NodePath("..")
+node_uuid = "zhenwu"
+is_static = true
+
+[node name="Map" type="CanvasLayer" parent="."]
+visible = false
+script = ExtResource("40_ersld")
+
+[node name="Control" type="Control" parent="Map"]
+layout_mode = 3
+anchor_left = 0.1
+anchor_top = 0.2
+anchor_right = 0.9
+anchor_bottom = 0.8
+offset_bottom = 0.00048828125
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Map/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PreviewTexture" type="TextureRect" parent="Map/Control/HBoxContainer"]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_267do")
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("41_34hgw")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Map/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 84
+
+[node name="Library" parent="Map/Control/HBoxContainer/VBoxContainer" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 61
+text = "图书馆"
+
+[node name="Church" parent="Map/Control/HBoxContainer/VBoxContainer" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 61
+text = "教堂"
+
+[node name="Forest" parent="Map/Control/HBoxContainer/VBoxContainer" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 61
+text = "森林"
+
+[node name="Cafeteria" parent="Map/Control/HBoxContainer/VBoxContainer" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 61
+text = "餐厅"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Map"]
+libraries = {
+&"": SubResource("AnimationLibrary_wlys1")
+}
+
+[node name="Node" type="Node" parent="Map"]
+script = ExtResource("45_2h8y6")
+node_uuid = "map"
+is_static = true
+
+[node name="UiButton" type="CanvasLayer" parent="."]
+layer = 110
+
+[node name="OpenQuestion" parent="UiButton" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1153.0
+offset_top = 995.0
+offset_right = 1263.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 51
+text = "追问"
+
+[node name="OpenProveButton" parent="UiButton" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1362.0
+offset_top = 995.0
+offset_right = 1482.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 56
+text = "笔记"
+
+[node name="HistoryButton" parent="UiButton" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1581.0
+offset_top = 995.0
+offset_right = 1701.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 56
+text = "历史"
+
+[node name="SettingButton" parent="UiButton" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 1800.0
+offset_top = 995.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 56
+text = "设置"
+
+[node name="Camera2D" type="Camera2D" parent="." node_paths=PackedStringArray("follower")]
+limit_top = 0
+limit_bottom = 1080
+script = ExtResource("5_tr56l")
+follower = NodePath("../Bg/MiddlePoint")
+
+[node name="Setting" type="CanvasLayer" parent="."]
+layer = 130
+visible = false
+script = ExtResource("9_c7fbu")
+
+[node name="Panel" type="Panel" parent="Setting"]
+material = SubResource("ShaderMaterial_y0y5h")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Setting"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Setting/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 91
+text = "设置"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Setting/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Setting/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.3019608, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 51
+text = "Master"
+horizontal_alignment = 1
+
+[node name="HSlider" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("47_fgo0e")]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Setting/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.3019608, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 51
+text = "Music"
+horizontal_alignment = 1
+
+[node name="HSlider" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer2" instance=ExtResource("47_fgo0e")]
+layout_mode = 2
+bus = "Music"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Setting/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.3019608, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 51
+text = "SFX"
+horizontal_alignment = 1
+
+[node name="HSlider" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer3" instance=ExtResource("47_fgo0e")]
+layout_mode = 2
+bus = "SFX"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Setting/VBoxContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 84
+
+[node name="Label" type="Label" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer4"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.3019608, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 51
+text = "SaveGame"
+horizontal_alignment = 1
+
+[node name="SaveButton" type="Button" parent="Setting/VBoxContainer/VBoxContainer/HBoxContainer4"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "保存游戏"
+
+[node name="MenuButton" parent="Setting" instance=ExtResource("52_cm045")]
+unique_name_in_owner = true
+offset_left = 542.0
+offset_top = 995.0
+offset_right = 835.0
+offset_bottom = 1080.0
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 56
+text = "返回菜单"
+
+[node name="ReturnButton" parent="Setting" instance=ExtResource("52_cm045")]
+offset_left = 1084.0
+offset_top = 995.0
+offset_right = 1377.0
+offset_bottom = 1080.0
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 56
+text = "返回游戏"
+
+[node name="Node" type="Node" parent="."]
+script = ExtResource("48_mmq3w")
+node_uuid = "game"
+is_static = true
+
+[node name="Diaocha" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("52_kw3b2")
+
+[node name="BlodeButton" type="Button" parent="Diaocha"]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 0
+offset_left = 772.00006
+offset_top = 909.00006
+offset_right = 872.00006
+offset_bottom = 979.00006
+rotation = -0.5969026
+theme_override_styles/normal = SubResource("StyleBoxFlat_721q3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cl4qa")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kw3b2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0hlug")
+
+[node name="FangButton" type="Button" parent="Diaocha"]
+custom_minimum_size = Vector2(100, 170)
+layout_mode = 0
+offset_left = 1344.0
+offset_top = 848.99994
+offset_right = 1444.0
+offset_bottom = 1018.99994
+rotation = -0.27576202
+theme_override_styles/normal = SubResource("StyleBoxFlat_721q3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cl4qa")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kw3b2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0hlug")
+
+[node name="WindowButton" type="Button" parent="Diaocha"]
+custom_minimum_size = Vector2(200, 300)
+layout_mode = 0
+offset_left = 824.00006
+offset_top = 329.0
+offset_right = 1024.0
+offset_bottom = 629.0
+rotation = 0.8709193
+theme_override_styles/normal = SubResource("StyleBoxFlat_721q3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cl4qa")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kw3b2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0hlug")
+
+[node name="WindowButton2" type="Button" parent="Diaocha"]
+custom_minimum_size = Vector2(200, 400)
+layout_mode = 0
+offset_left = 277.0
+offset_top = 171.0
+offset_right = 477.0
+offset_bottom = 571.0
+rotation = 0.8709193
+theme_override_styles/normal = SubResource("StyleBoxFlat_721q3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cl4qa")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kw3b2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0hlug")
+
+[node name="BookButton" type="Button" parent="Diaocha"]
+custom_minimum_size = Vector2(200, 400)
+layout_mode = 0
+offset_left = 741.00006
+offset_top = 822.00006
+offset_right = 1141.0
+offset_bottom = 1222.0
+rotation = 2.2828906
+scale = Vector2(1, 0.64)
+theme_override_styles/normal = SubResource("StyleBoxFlat_721q3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cl4qa")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kw3b2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0hlug")
+
+[node name="ED" type="CanvasLayer" parent="."]
+layer = 1000
+visible = false
+script = ExtResource("54_grfc0")
+
+[node name="TextureRect" type="TextureRect" parent="ED"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("55_tlry5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ED"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 71
+text = "雾岛莉亚: 饰演者雾岛莉亚"
+
+[editable path="Prove/PanelContainer/MarginContainer/HBoxContainer/SpecialProveSolt"]

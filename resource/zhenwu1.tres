@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=4 format=3 uid="uid://16fq67sxl2pr"]
+
+[ext_resource type="Texture2D" uid="uid://dxv68ocvpm8ch" path="res://assets/character/1sk.png" id="1_5oft1"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_q7dam"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nygi3"]
+atlas = ExtResource("1_5oft1")
+region = Rect2(956, 143, 199, 235)
+
+[resource]
+script = ExtResource("1_q7dam")
+name = "「恋人」面具"
+description = "这是我的面具，塔罗牌大阿卡纳6号，给予我魅惑的魔法。"
+icon = SubResource("AtlasTexture_nygi3")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

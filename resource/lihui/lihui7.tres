@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LiHui" load_steps=6 format=3 uid="uid://b3mrif2fov8ub"]
+
+[ext_resource type="Script" uid="uid://bkw3jfnlhhb6f" path="res://resource/lihui.gd" id="1_6uxyk"]
+[ext_resource type="Texture2D" uid="uid://dusdpcerlhpp" path="res://assets/character/7.png" id="2_n5p8x"]
+[ext_resource type="Texture2D" uid="uid://bf4wcjj4xci3f" path="res://assets/character/7zz.png" id="3_md611"]
+[ext_resource type="Texture2D" uid="uid://ccxjvjwsmiecj" path="res://assets/character/7tq.png" id="4_awqcp"]
+[ext_resource type="Texture2D" uid="uid://dipmklrlbh114" path="res://assets/character/7ml.png" id="5_fa7qs"]
+
+[resource]
+script = ExtResource("1_6uxyk")
+character_name = "蕾希"
+sprites = Dictionary[String, Texture2D]({
+"ax": ExtResource("2_n5p8x"),
+"ml": ExtResource("5_fa7qs"),
+"tq": ExtResource("4_awqcp"),
+"zz": ExtResource("3_md611")
+})

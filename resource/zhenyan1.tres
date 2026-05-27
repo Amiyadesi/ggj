@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ZhenYan" load_steps=3 format=3 uid="uid://d2gyeribst4ye"]
+
+[ext_resource type="Resource" uid="uid://daqs7dcl2aa33" path="res://resource/zhenwu4.tres" id="1_a1pfq"]
+[ext_resource type="Script" uid="uid://b2yya6ea35h0u" path="res://resource/zhenyan.gd" id="1_uo0xg"]
+
+[resource]
+script = ExtResource("1_uo0xg")
+zhenren_list = Array[String](["米娜", "米娜", "索菲", "浅见瞳"])
+zhenyan_list = Array[String](["[color=gold]说实话，我还是不愿意相信我们之间有一个凶手。明明大家在一起很开心的……[/color]", "[color=gold]呐，我说，会不会……这只是一个意外……根本不存在凶手。[/color]", "[color=purple]我尝试[color=darkviolet]「读取大家的情绪」[/color]，但现在却只能看到一片模糊的浑浊感。[/color]", "[color=lightgreen]米娜说的对……大家都是同伴……一定是这样的。[/color]"])
+zhuiwen_list = Dictionary[int, Dictionary]({
+0: {
+"（认同）米娜，我理解你的心情": "zhuiwen0"
+},
+1: {
+"（质疑）真的会这么巧吗？": "zhuiwen1"
+},
+2: {
+"（追问）你具体是什么感觉？": "zhuiwen2"
+},
+3: {
+"（安慰）别担心": "zhuiwen3"
+}
+})
+special_index = 1
+needed_zhenwu = ExtResource("1_a1pfq")
+metadata/_custom_type_script = "uid://b2yya6ea35h0u"

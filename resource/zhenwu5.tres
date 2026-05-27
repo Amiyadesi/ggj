@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZhenWu" load_steps=4 format=3 uid="uid://clbqnilu1wam1"]
+
+[ext_resource type="Texture2D" uid="uid://mk6ltvoihs58" path="res://assets/bg/in_firelib.png" id="1_7pk1e"]
+[ext_resource type="Script" uid="uid://bg48hjlw8xj60" path="res://resource/zhenwu.gd" id="1_script"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0kl4"]
+atlas = ExtResource("1_7pk1e")
+region = Rect2(1883, 1221, 302, 159)
+
+[resource]
+script = ExtResource("1_script")
+name = "图书馆的放大镜"
+description = "在图书馆书桌上找到的放大镜，不清楚是什么用途。"
+icon = SubResource("AtlasTexture_q0kl4")
+metadata/_custom_type_script = "uid://bg48hjlw8xj60"

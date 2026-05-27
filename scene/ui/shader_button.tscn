@@ -1,0 +1,48 @@
+[gd_scene load_steps=4 format=3 uid="uid://dssid7iw4aqb6"]
+
+[ext_resource type="Script" uid="uid://c2qtfgumfei5" path="res://scene/ui/shader_button.gd" id="1_q8250"]
+[ext_resource type="AudioStream" uid="uid://dmg6ptd5ktiff" path="res://assets/sound/computer-mouse-click-352734.mp3" id="2_bdj1w"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_54jej"]
+bg_color = Color(1, 1, 1, 0.49019608)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 1)
+
+[node name="Button" type="Button"]
+offset_right = 64.0
+offset_bottom = 23.0
+text = "开始游戏"
+script = ExtResource("1_q8250")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_54jej")
+
+[node name="Label" type="Label" parent="."]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_right = 1.0
+offset_bottom = 23.0
+theme_type_variation = &"ThanksLable"
+theme_override_colors/font_outline_color = Color(0.12323087, 0.1232309, 1.2032688e-08, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+
+[node name="PressAudio" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_bdj1w")
+
+[node name="SelectAudio" type="AudioStreamPlayer" parent="."]
+
+[connection signal="resized" from="Label" to="." method="_on_label_resized"]
